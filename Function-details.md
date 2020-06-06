@@ -13,9 +13,8 @@
 * void makeImageGrayscale()
 * void makeImageMonochrome()
 * void makeImageNegative();
-* void createCollage(ImageData &image1, ImageData &image2,const char *outImageName, bool isVertical) 
-* void collageVerticalMatrix(ImageData &image1, ImageData &image2);
-* void collageHorizontalMatrix(ImageData &image1, ImageData &image2);
-*
-*
+* void createCollage(ImageData &image1, ImageData &image2,const char *outImageName, bool isVertical) Създава нова снимка(колаж) с име outImageName, образувана от image1 и image2, съединени вертикално(isVertical = true) или хоризонтално (isVertical = false).  
+## Session:
+  
+
 
